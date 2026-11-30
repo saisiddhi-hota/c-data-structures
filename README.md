@@ -9,3 +9,8 @@ Menu-driven BST implementations using linked representation across `BSToperation
 - **Extremes Lookup:** `min(struct node*)` and `max(struct node*)`
 - **Tree Traversals:** `preorder(struct node*)`, `inorder(struct node*)`, and `postorder(struct node*)`
 - **Node Deletion:** `delete(struct node*, int)` verified via inorder traversal (`BSTdelete.c`)
+### Array-Based Queues
+Menu-driven array queue implementations covering standard FIFO, wrap-around circular indexing, and double-ended operations:
+- **Linear Queue (`linearQinsertdeletedisplay.c`):** `insert(int item)`, `delete()`, and `Display()`
+- **Circular Queue (`circularQinsertdeletedisplay.c`):** `insert(int item)`, `delete()`, and `Display()`
+- **Double-Ended Queue (`DeQinsertdeletedisplay.c`):** `insert_at_rear(int item)`, `insert_at_front(int item)`, `Delete_from_front()`, `Delete_from_rear()`, and `display()`
