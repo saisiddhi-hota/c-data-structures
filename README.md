@@ -19,3 +19,8 @@ C implementations covering singly, doubly, and circular linked list operations:
 - **Circular Linked List (`circularlinkedlist.c`):** Circular list creation and operations
 - **Singly Linked List (`singlecreatedisplaysearchsortreverse.c`, `singlelinkedlisteverything.c`, `createdisplayinsertdeletecount.c`):** Creation, display, insertion, deletion, counting, searching, sorting, and reversal
 - **Doubly Linked List (`doublecreatedisplayinsertdeletecount.c`):** Creation, display, insertion, deletion, and counting
+### Matrices & Sparse Matrices
+C programs for 2D matrix allocation, square matrix views, and 3-tuple `(R, C, V)` sparse matrix operations:
+- **2D Allocation & Square Views (`dynamic2d.c`, `diagonalupperlower.c`):** Dynamic 2D array handling along with diagonal, upper triangular, and lower triangular matrix display
+- **3-Tuple Conversions (`sparsetorcv.c`, `rcvtosparse.c`):** Converting between dense matrices and compact `(Row, Col, Value)` 3-tuple format
+- **3-Tuple Operations (`sparsetranspose.c`, `sparsematrixfun.c`):** Sparse matrix transpose and function-based sparse matrix operations
