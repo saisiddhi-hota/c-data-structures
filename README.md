@@ -14,3 +14,8 @@ Menu-driven array queue implementations covering standard FIFO, wrap-around circ
 - **Linear Queue (`linearQinsertdeletedisplay.c`):** `insert(int item)`, `delete()`, and `Display()`
 - **Circular Queue (`circularQinsertdeletedisplay.c`):** `insert(int item)`, `delete()`, and `Display()`
 - **Double-Ended Queue (`DeQinsertdeletedisplay.c`):** `insert_at_rear(int item)`, `insert_at_front(int item)`, `Delete_from_front()`, `Delete_from_rear()`, and `display()`
+### Linked Lists
+C implementations covering singly, doubly, and circular linked list operations:
+- **Circular Linked List (`circularlinkedlist.c`):** Circular list creation and operations
+- **Singly Linked List (`singlecreatedisplaysearchsortreverse.c`, `singlelinkedlisteverything.c`, `createdisplayinsertdeletecount.c`):** Creation, display, insertion, deletion, counting, searching, sorting, and reversal
+- **Doubly Linked List (`doublecreatedisplayinsertdeletecount.c`):** Creation, display, insertion, deletion, and counting
