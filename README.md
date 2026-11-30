@@ -29,3 +29,8 @@ C programs for array manipulation, matrix transformations, and polynomial arithm
 - **1-D Array Operations (`1Doperations.c`, `merge.c`):** Menu-driven insert/delete at index, linear search, ascending sort, and merging two 1-D arrays
 - **Matrix & Image Rotation (`matrixmultiply.c`, `transpose.c`, `ninetydegree.c`):** Matrix multiplication, matrix transpose, and in-place 90-degree clockwise rotation on an $n \times n$ matrix
 - **Polynomial Arithmetic (`polynomial.c`):** Single-variable polynomial representation via 1-D arrays supporting addition, subtraction, and multiplication
+### Structures, Pointers & Dynamic Memory
+C programs working with `struct` definitions, pass-by-address, and dynamic memory allocation:
+- **Employee & Student Records (`structemployee.c`, `studentgpa.c`):** Employee payroll with gross salary via structure arrays, and dynamic allocation for student `Roll_No`, `Semester`, and `SGPA` records
+- **Complex, Rational & Time Structures (`complex.c`, `swap.c`, `structuretime.c`):** Complex number addition and call-by-address multiplication, swapping rational (`num`, `denum`) structures, and adding `Time` (`hours`, `minutes`) structures
+- **Dynamic 1-D Array (`dynamicarray.c`):** Even and odd element sum calculation over a dynamically allocated array
