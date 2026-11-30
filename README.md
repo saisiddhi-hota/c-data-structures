@@ -24,3 +24,8 @@ C programs for 2D matrix allocation, square matrix views, and 3-tuple `(R, C, V)
 - **2D Allocation & Square Views (`dynamic2d.c`, `diagonalupperlower.c`):** Dynamic 2D array handling along with diagonal, upper triangular, and lower triangular matrix display
 - **3-Tuple Conversions (`sparsetorcv.c`, `rcvtosparse.c`):** Converting between dense matrices and compact `(Row, Col, Value)` 3-tuple format
 - **3-Tuple Operations (`sparsetranspose.c`, `sparsematrixfun.c`):** Sparse matrix transpose and function-based sparse matrix operations
+### 1-D Arrays, Matrices & Polynomials
+C programs for array manipulation, matrix transformations, and polynomial arithmetic:
+- **1-D Array Operations (`1Doperations.c`, `merge.c`):** Menu-driven insert/delete at index, linear search, ascending sort, and merging two 1-D arrays
+- **Matrix & Image Rotation (`matrixmultiply.c`, `transpose.c`, `ninetydegree.c`):** Matrix multiplication, matrix transpose, and in-place 90-degree clockwise rotation on an $n \times n$ matrix
+- **Polynomial Arithmetic (`polynomial.c`):** Single-variable polynomial representation via 1-D arrays supporting addition, subtraction, and multiplication
